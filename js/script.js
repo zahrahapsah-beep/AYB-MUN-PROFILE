@@ -42,9 +42,6 @@ document.getElementById('mBackdrop').onclick = () => toggleMenu(false);
 document.querySelectorAll('.m-panel a').forEach((a, i) => { a.style.transitionDelay = (150 + i*75) + 'ms'; a.addEventListener('click', () => toggleMenu(false)); });
 document.querySelector('.m-panel .btn-white').style.transitionDelay = '450ms';
 
-/* ===================== COVER SOUND TOGGLE ===================== */
-const heroVideo = document.getElementById('heroVideo'), soundBtn = document.getElementById('soundBtn');
-soundBtn.onclick = () => { heroVideo.muted = !heroVideo.muted; if (!heroVideo.muted) heroVideo.play(); soundBtn.classList.toggle('on', !heroVideo.muted); };
 
 /* ===================== MARQUEE ===================== */
 const marqueePics = ["conf25-1","pc-8","welcome-8","mock-3","conf25-6","pc-15","welcome-12","mock-5","conf25-9","pc-2","welcome-4",

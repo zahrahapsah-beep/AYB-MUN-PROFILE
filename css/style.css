@@ -51,16 +51,6 @@ img{display:block}
 @media(min-width:768px){.hero-sub{font-size:16px;margin-top:28px}.hero .btn-white{margin-top:36px}}
 .hero-in{opacity:0;transform:translateY(24px);animation:heroIn 1.2s var(--ease) forwards}
 @keyframes heroIn{to{opacity:1;transform:none}}
-.sound{position:absolute;bottom:32px;left:32px;display:flex;align-items:center;gap:12px;background:none;border:none;cursor:pointer;font-family:'Montserrat',sans-serif;text-align:left}
-.sound .circle{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;gap:2px;transition:border-color .3s}
-.sound:hover .circle{border-color:rgba(255,255,255,.5)}
-.sound .circle i{width:14px;height:1.5px;background:#fff;border-radius:2px;transition:all .3s}
-.sound.on .circle i{width:2px;height:10px;animation:eq .9s ease-in-out infinite alternate}
-.sound.on .circle i:nth-child(2){animation-delay:.2s}.sound.on .circle i:nth-child(3){animation-delay:.4s}
-.sound:not(.on) .circle i:nth-child(n+2){display:none}
-@keyframes eq{from{transform:scaleY(.3)}to{transform:scaleY(1.3)}}
-.sound span{color:rgba(255,255,255,.6);font-size:12px;line-height:1.35}
-@media(max-width:767px){.sound{display:none}}
 
 /* navbar */
 .nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:20px 48px;transition:background .4s,padding .4s,backdrop-filter .4s}
@@ -84,7 +74,7 @@ img{display:block}
 body.menu-open .m-backdrop{opacity:1;pointer-events:auto}
 body.menu-open .m-panel{transform:none}
 body.menu-open .m-panel a.ml,body.menu-open .m-panel .btn-white{opacity:1;transform:none}
-@media(max-width:1100px){.nav,.nav.scrolled{padding-left:24px;padding-right:24px}.nav-links,.nav .btn-white{display:none}.burger{display:block}.brand{font-size:20px}}
+@media(max-width:1320px){.nav,.nav.scrolled{padding-left:24px;padding-right:24px}.nav-links,.nav .btn-white{display:none}.burger{display:block}.brand{font-size:20px}}
 
 /* ================= MARQUEE ================= */
 .marquee{padding:160px 0 40px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
@@ -156,6 +146,7 @@ body.menu-open .m-panel a.ml,body.menu-open .m-panel .btn-white{opacity:1;transf
 .cd b{display:block;font-family:'Kanit',sans-serif;font-weight:800;font-size:clamp(2.2rem,6vw,5rem);line-height:1;color:#fff;font-variant-numeric:tabular-nums}
 .cd span{font-family:'Kanit',sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.2em;font-size:.75rem;opacity:.7}
 .join-note{font-family:'Kanit',sans-serif;font-weight:300;opacity:.75;margin-bottom:96px}
+.join-actions{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:16px;margin:-60px 0 96px}
 .links{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1200px;margin:0 auto;text-align:left}
 .link-card{border-radius:32px;padding:32px;background:rgba(0,14,46,.45);border:1px solid rgba(220,233,255,.18);display:flex;flex-direction:column;gap:10px;transition:transform .4s var(--ease),background .4s,border-color .4s;min-height:230px}
 .link-card:hover{transform:translateY(-8px);background:rgba(0,14,46,.7);border-color:var(--sky)}

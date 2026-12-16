@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AYBÜMUN'27 Conference — AYBÜMUN</title>
+<link rel="icon" href="images/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet" />
+<!-- shared design of the whole site, then the extra styles for this page only -->
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/aybumun27.css" />
+</head>
+<body>
+<main>
+
+<!-- ======================= NAVBAR (same as the main page) ======================= -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="brand"><img src="images/logo.png" alt="AYBÜMUN logo" />AYBÜMUN</a>
+  <div class="nav-links">
+    <a href="index.html#about">About</a>
+    <a href="index.html#why">Why join</a>
+    <a href="index.html#journey">Conferences</a>
+    <a href="aybumun27.html" class="current">AYBÜMUN'27</a>
+    <a href="index.html#join">Contact</a>
+    <a href="member.html">Executive Members</a>
+  </div>
+  <a href="https://forms.gle/RqefCAZMyVkRaRBP9" target="_blank" rel="noopener" class="btn-white button-glow">Become a member</a>
+  <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="m-backdrop" id="mBackdrop"></div>
+<aside class="m-panel" id="mPanel">
+  <a class="ml" href="index.html#about">About</a>
+  <a class="ml" href="index.html#why">Why join</a>
+  <a class="ml" href="index.html#journey">Conferences</a>
+  <a class="ml" href="aybumun27.html">AYBÜMUN'27</a>
+  <a class="ml" href="index.html#join">Contact</a>
+  <a class="ml" href="member.html">Executive Members</a>
+  <a href="https://forms.gle/RqefCAZMyVkRaRBP9" target="_blank" rel="noopener" class="btn-white button-glow">Become a member</a>
+</aside>
+
+<!-- ======================= PAGE COVER ======================= -->
+<header class="c27-hero" id="top">
+  <img class="c27-hero-bg" src="images/aybumun27-bg.webp" alt="" />
+  <div class="c27-hero-shade"></div>
+  <div class="c27-hero-inner">
+    <p class="eyebrow hero-in" style="animation-delay:.1s">The next conference</p>
+    <h1 class="c27-title hero-in" style="animation-delay:.25s">AYBÜMUN'27</h1>
+    <p class="c27-sub hero-in" style="animation-delay:.4s">Reformation Over Dissolution</p>
+
+    <!-- quick facts: edit these when details are confirmed -->
+    <div class="c27-facts hero-in" style="animation-delay:.55s">
+      <div><small>Date</small><b>March 2027</b></div>
+      <div><small>Place</small><b>AYBÜ, Ankara</b></div>
+      <div><small>Edition</small><b>2nd conference</b></div>
+    </div>
+
+    <div class="countdown hero-in" style="animation-delay:.7s">
+      <div class="cd"><b id="cdD">000</b><span>Days</span></div>
+      <div class="cd"><b id="cdH">00</b><span>Hours</span></div>
+      <div class="cd"><b id="cdM">00</b><span>Minutes</span></div>
+      <div class="cd"><b id="cdS">00</b><span>Seconds</span></div>
+    </div>
+
+    <div class="c27-actions hero-in" style="animation-delay:.85s">
+      <a href="https://www.instagram.com/aybumun" target="_blank" rel="noopener" class="btn-white button-glow">Get updates on Instagram</a>
+      <a href="#committees" class="ghost">See committees</a>
+    </div>
+  </div>
+</header>
+
+<!-- ======================= ABOUT THE CONFERENCE ======================= -->
+<section class="c27-section" id="about-conf">
+  <p class="eyebrow fade">About the</p>
+  <h2 class="big-heading hero-heading fade" style="--fy:40px">Conference</h2>
+  <div class="c27-text">
+    <p class="fade">After welcoming 125 participants to our very first conference in 2025, AYBÜMUN is coming back with its second edition. AYBÜMUN'27 brings university students together for days of formal debate, negotiation and resolution writing, simulating the work of the United Nations.</p>
+    <p class="fade" style="--fdl:.1s">Whether you are an experienced delegate or attending your first MUN, AYBÜMUN'27 is a place to speak up, think critically, meet students who care about global issues and leave as a more confident diplomat.</p>
+  </div>
+</section>
+
+<!-- ======================= LAST TIME IN NUMBERS ======================= -->
+<section class="c27-stats" aria-label="AYBÜMUN'25 in numbers">
+  <div class="c27-stat fade"><b>125</b><span>participants at AYBÜMUN'25</span></div>
+  <div class="c27-stat fade" style="--fdl:.1s"><b>2</b><span>committees: UNSC &amp; UN Women</span></div>
+  <div class="c27-stat fade" style="--fdl:.2s"><b>≈50</b><span>delegates at our Practice Conference</span></div>
+  <div class="c27-stat fade" style="--fdl:.3s"><b>2nd</b><span>edition coming in 2027</span></div>
+</section>
+
+<!-- ======================= COMMITTEES ======================= -->
+<section class="c27-section" id="committees">
+  <p class="eyebrow fade">AYBÜMUN'27</p>
+  <h2 class="big-heading hero-heading fade" style="--fy:40px">Committees</h2>
+  <p class="c27-lead fade">The committees and agenda items for AYBÜMUN'27 will be announced on our Instagram. Here is what delegates debated at AYBÜMUN'25.</p>
+
+  <!-- Committee cards: copy one <article> block to add a committee -->
+  <div class="c27-committees">
+    <article class="c27-com fade">
+      <span class="c27-tag">Announced soon</span>
+      <h3>AYBÜMUN'27 committees</h3>
+      <p>New committees and agenda items are on the way. Follow <a href="https://www.instagram.com/aybumun" target="_blank" rel="noopener">@aybumun</a> to be the first to know.</p>
+    </article>
+    <article class="c27-com fade" style="--fdl:.1s">
+      <span class="c27-tag past">At AYBÜMUN'25</span>
+      <h3>UN Security Council</h3>
+      <p>The Israel–Iran Conflict and Its Implications for International Peace and Security.</p>
+    </article>
+    <article class="c27-com fade" style="--fdl:.2s">
+      <span class="c27-tag past">At AYBÜMUN'25</span>
+      <h3>UN Women</h3>
+      <p>The Situation of Women and Girls in Afghanistan under Taliban Rule.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ======================= KEY DATES ======================= -->
+<section class="c27-section c27-white" id="dates">
+  <p class="eyebrow fade">Mark your calendar</p>
+  <h2 class="big-heading fade" style="--fy:40px">Key dates</h2>
+
+  <!-- Timeline: change "To be announced" to real dates when they are confirmed -->
+  <ol class="c27-timeline">
+    <li class="fade"><span class="c27-when">To be announced</span><h3>Applications open</h3><p>Delegate, chair and team applications open through our registration form.</p></li>
+    <li class="fade" style="--fdl:.1s"><span class="c27-when">To be announced</span><h3>Committee allocations</h3><p>Delegates receive their committee and country, plus the study guide.</p></li>
+    <li class="fade" style="--fdl:.2s"><span class="c27-when">To be announced</span><h3>Training session</h3><p>A short session on Rules of Procedure for first-time delegates.</p></li>
+    <li class="fade" style="--fdl:.3s"><span class="c27-when">March 2027</span><h3>Conference days</h3><p>Opening ceremony, committee sessions, social events and the closing ceremony.</p></li>
+  </ol>
+</section>
+
+<!-- ======================= WAYS TO TAKE PART ======================= -->
+<section class="c27-section" id="roles">
+  <p class="eyebrow fade">Ways to</p>
+  <h2 class="big-heading hero-heading fade" style="--fy:40px">Take part</h2>
+  <div class="c27-roles">
+    <div class="c27-role fade"><b>01</b><h3>Delegate</h3><p>Represent a country, give speeches, negotiate with others and write resolutions.</p></div>
+    <div class="c27-role fade" style="--fdl:.1s"><b>02</b><h3>Chair</h3><p>Lead a committee, guide the debate and keep the Rules of Procedure running smoothly.</p></div>
+    <div class="c27-role fade" style="--fdl:.2s"><b>03</b><h3>Organisation team</h3><p>Help behind the scenes with logistics, press, media and making the conference happen.</p></div>
+  </div>
+</section>
+
+<!-- ======================= PHOTOS FROM AYBÜMUN'25 ======================= -->
+<section class="c27-section" id="memories">
+  <p class="eyebrow fade">Memories from</p>
+  <h2 class="big-heading hero-heading fade" style="--fy:40px">AYBÜMUN'25</h2>
+  <div class="c27-photos">
+    <img class="fade" src="images/small/conf25-7.jpg" alt="AYBÜMUN'25" loading="lazy" />
+    <img class="fade" style="--fdl:.05s" src="images/small/conf25-2.jpg" alt="AYBÜMUN'25" loading="lazy" />
+    <img class="fade" style="--fdl:.1s" src="images/small/conf25-4.jpg" alt="AYBÜMUN'25" loading="lazy" />
+    <img class="fade" style="--fdl:.15s" src="images/small/conf25-6.jpg" alt="AYBÜMUN'25" loading="lazy" />
+    <img class="fade" style="--fdl:.2s" src="images/small/conf25-9.jpg" alt="AYBÜMUN'25" loading="lazy" />
+    <img class="fade" style="--fdl:.25s" src="images/small/conf25-11.jpg" alt="AYBÜMUN'25" loading="lazy" />
+  </div>
+  <a href="index.html#journey" class="ghost fade c27-more">See all our events</a>
+</section>
+
+<!-- ======================= STAY UPDATED ======================= -->
+<section class="join c27-join">
+  <p class="eyebrow fade" style="margin-bottom:18px">Don't miss</p>
+  <h2 class="big-heading hero-heading fade" style="--fy:40px;font-size:clamp(2.4rem,8vw,110px)">AYBÜMUN'27</h2>
+  <p class="join-note fade" style="margin-bottom:40px">Registration details will be shared on our Instagram and WhatsApp group first.</p>
+  <div class="c27-actions fade">
+    <a href="https://www.instagram.com/aybumun" target="_blank" rel="noopener" class="cta">Follow @aybumun</a>
+    <a href="https://chat.whatsapp.com/FLp9yHF94jkEtPsnHIZFHk" target="_blank" rel="noopener" class="ghost">Join WhatsApp group</a>
+  </div>
+</section>
+
+<footer>
+  <a href="index.html" class="brand"><img src="images/logo.png" alt="" />AYBÜMUN</a>
+  <span class="tag">Developing Future Leaders in International Relations</span>
+  <small>Website designed by Zahra Hapsah · @zahrahapsah</small>
+</footer>
+</main>
+
+<script src="js/aybumun27.js"></script>
+</body>
+</html>
