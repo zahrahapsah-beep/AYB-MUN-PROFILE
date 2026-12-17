@@ -27,6 +27,18 @@
 .c27-text p,.c27-lead{font-family:'Kanit',sans-serif;font-weight:300;font-size:clamp(1rem,1.7vw,1.25rem);line-height:1.7;color:var(--ink)}
 .c27-lead{max-width:680px;margin:32px auto 0;opacity:.8}
 
+/* ---------- supporter logos (announcement section) ---------- */
+.c27-partners{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:clamp(32px,6vw,80px);margin-top:64px}
+.c27-partners img{height:clamp(90px,12vw,150px);width:auto;max-width:100%}
+/* red ministry logo: brighter red + soft white glow so it doesn't sink into the navy */
+.c27-partners .logo-red{background:radial-gradient(circle,rgba(255,255,255,.16) 0%,rgba(255,255,255,.07) 50%,rgba(255,255,255,0) 71%);border-radius:50%}
+.c27-text strong{font-weight:600;color:#fff}
+/* smaller gap around the divider under the announcement */
+#announcement{padding-bottom:44px}
+#about-conf{padding-top:44px}
+/* thin divider line between the announcement and About the conference */
+.c27-divider{border:none;height:1px;width:min(720px,50%);margin:0 auto;background:linear-gradient(90deg,transparent,var(--sky),transparent)}
+
 /* ---------- numbers strip ---------- */
 .c27-stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(220,233,255,.15);border-bottom:1px solid rgba(220,233,255,.15);max-width:1300px;margin:0 auto}
 .c27-stat{padding:48px 24px;text-align:center;border-right:1px solid rgba(220,233,255,.15)}
@@ -81,6 +93,7 @@
 }
 @media(max-width:640px){
   .c27-section{padding:90px 20px}
+  .c27-section .big-heading{font-size:clamp(2rem,10.5vw,3rem)} /* long words like CONFERENCE stay on one line */
   .c27-hero-inner{padding:110px 16px 60px}
   .c27-photos img{border-radius:18px}
   .c27-stat{padding:32px 12px}
