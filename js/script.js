@@ -6,7 +6,7 @@
 
 /* ===================== CONTENT ===================== */
 const range = (p, n) => Array.from({length:n}, (_, i) => `${p}-${i+1}`);
-const albums = { conf25: range('conf25',11), pc: range('pc',16), welcome: range('welcome',17), mock: range('mock',11) };
+const albums = { conf25: range('conf25',11), pc: range('pc',16), welcome: range('welcome',17), mock: range('mock',11), speaking: range('speaking',21) };
 
 const whyItems = [
   ["Build confidence in public speaking", "Practice expressing your ideas clearly and speaking in front of others."],
@@ -30,6 +30,9 @@ const journey = [
   { id:"mock", cat:"Club Event", name:"1st Mock Debate", stat:"Placards up — our members' first taste of committee debate",
     imgs:["mock-1","mock-11","mock-6"],
     text:"At our 1st Mock Debate, members stepped into the roles of country delegates, raised their placards, and practised the Rules of Procedure in a real committee setting, with chairs guiding the session." },
+  { id:"speaking", cat:"Club Event", name:"Speaking Club: Diplomatic Deception", stat:"MUN Procedure Crash Course and Game Night",
+    imgs:["speaking-3","speaking-6","speaking-1"],
+    text:"A night of coffee, laughter, games, and great conversation in a humble coffee shop around Kızılay. It was a night to remember." },
 ];
 
 /* ===================== NAV + MOBILE MENU ===================== */
