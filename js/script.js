@@ -116,8 +116,8 @@ addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimat
 addEventListener('resize', onScroll);
 
 /* ===================== COUNTDOWN (AYBÜMUN'27) ===================== */
-// Date estimated from the Wix countdown; change it to the official date.
-const target = new Date('2027-03-18T09:00:00+03:00').getTime();
+// First day of the conference, 09:00 Türkiye time. Keep it the same as in aybumun27.js.
+const target = new Date('2027-03-19T09:00:00+03:00').getTime();
 const pad = (v, l=2) => String(v).padStart(l, '0');
 function tick() {
   const d = Math.max(0, target - Date.now());

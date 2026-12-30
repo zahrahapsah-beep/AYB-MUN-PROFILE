@@ -20,6 +20,7 @@
 .c27-facts b{font-family:'Kanit',sans-serif;font-weight:500;color:#fff}
 .c27-hero .countdown{margin:36px 0 36px}
 .c27-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;align-items:center}
+.c27-register{margin:36px 0 56px}   /* space above and below the bottom Register button */
 
 /* ---------- shared section layout ---------- */
 .c27-section{padding:130px 40px;text-align:center}

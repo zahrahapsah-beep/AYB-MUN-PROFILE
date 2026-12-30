@@ -19,7 +19,7 @@ document.querySelectorAll('.fade').forEach(el => io.observe(el));
 
 /* ===================== COUNTDOWN ===================== */
 // Keep this date the same as the one in script.js (main page countdown).
-const target = new Date('2027-03-18T09:00:00+03:00').getTime();
+const target = new Date('2027-03-19T09:00:00+03:00').getTime();
 const pad = (v, l=2) => String(v).padStart(l, '0');
 function tick() {
   const d = Math.max(0, target - Date.now());
